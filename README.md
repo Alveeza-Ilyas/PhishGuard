@@ -49,4 +49,3 @@ backend/ (FastAPI app) · frontend/ (React app: entry src/main.jsx) · ml/ (feat
 
 ## Note on duplicate files
 The workspace also holds an earlier, unused draft written separately (frontend/src/App.jsx, src/components/, one-file-per-page pages/*.jsx, util*.js; backend/app/config.py, db.py, schemas.py). The app runs from main.jsx and backend/app/main.py and does not use them.
-
