@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-navy-950 text-slate-200 antialiased; background-image: radial-gradient(900px 500px at 80% -10%, rgba(20,184,166,.12), transparent), radial-gradient(800px 500px at -10% 10%, rgba(30,64,175,.2), transparent); background-attachment: fixed; }
+@layer components {
+  .card { @apply rounded-2xl border border-white/10 bg-navy-800/60 p-5 shadow-lg backdrop-blur animate-fadeUp; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 px-5 py-2.5 font-semibold text-white transition hover:brightness-110 disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 px-4 py-2 text-sm text-slate-200 transition hover:bg-white/10; }
+  .btn-danger { @apply inline-flex items-center justify-center rounded-xl border border-red-500/40 px-4 py-2 text-sm text-red-300 transition hover:bg-red-500/10; }
+  .input { @apply w-full rounded-xl border border-white/10 bg-navy-900/80 px-4 py-2.5 text-slate-100 placeholder-slate-500 outline-none transition focus:border-teal-400 focus:ring-1 focus:ring-teal-400; }
+  .label { @apply mb-1 block text-sm font-medium text-slate-300; }
+}

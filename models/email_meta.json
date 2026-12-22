@@ -1,0 +1,25 @@
+{
+  "version": "email-lr-2026-12-22-SYNTHETIC",
+  "synthetic_data": true,
+  "rows": 1534,
+  "duplicates_removed": 66,
+  "train_rows": 1150,
+  "test_rows": 384,
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        190,
+        0
+      ],
+      [
+        0,
+        194
+      ]
+    ]
+  },
+  "warning": "Synthetic template data: train/test share phrasing, so scores are optimistic and NOT real-world."
+}

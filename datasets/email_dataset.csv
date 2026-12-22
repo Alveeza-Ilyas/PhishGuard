@@ -1,0 +1,21 @@
+subject,body,label
+Welcome to your new account,Thank you for registering. You can review your account settings whenever you are ready.,safe
+Your assignment submission was received,Your submission has been received. Please check your student portal for the receipt.,safe
+Monthly newsletter,Here are this month's updates and announcements. You can read them on our website.,safe
+Meeting reminder,This is a reminder about the team meeting scheduled for tomorrow. Please review the agenda.,safe
+Order confirmation,Your order has been recorded. You can view the order details in your account.,safe
+Library book due date,This is a reminder that your borrowed book is due next week. Please contact the library if needed.,safe
+Project progress update,The latest project notes are available in the shared workspace for the team.,safe
+Password changed successfully,"Your password was changed. If you made this change, no further action is required.",safe
+Event registration confirmed,Your registration is confirmed. The event information is available on the official event page.,safe
+Course announcement,The instructor has posted a new announcement in the course portal.,safe
+Urgent: account suspended,Your account will be closed immediately. Open the link below and enter your password and one-time code to restore access.,phishing
+You have won a prize,You have been selected for a valuable reward. Share your password and verification code to claim it now.,phishing
+Verify your password now,Your mailbox will stop working today unless you confirm your password through this form.,phishing
+Immediate payment required,Your payment failed. Send your card number and security details by replying to this email.,phishing
+Unusual login detected,We noticed unusual activity. Use the link in this message and provide your login details and OTP immediately.,phishing
+Delivery problem: confirm details,Your parcel is on hold. Enter your personal and payment information to arrange delivery.,phishing
+Final warning: account access,Your account access is at risk. Confirm your credentials now to avoid losing access.,phishing
+Refund waiting for approval,A refund is waiting. Provide your banking details and verification code to receive it.,phishing
+Security team request,Reply with your password so our team can verify your identity and secure your account.,phishing
+Claim your bonus today,Click the link and submit your account details and OTP to receive the limited-time bonus.,phishing
